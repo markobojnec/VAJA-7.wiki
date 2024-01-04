@@ -1,4 +1,4 @@
-                                            Welcome to the KTM Website - Best Enduro Motorcycle 2023
+                                        Welcome to the KTM Website - Best Enduro Motorcycle 2023
 
 
 # About the Site

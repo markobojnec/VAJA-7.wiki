@@ -1,1 +1,1 @@
-Interested in working with our team?[Click here to join the KTM Community](#)
+Interested in working with our team? [Click here to join the KTM Community](#)

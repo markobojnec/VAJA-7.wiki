@@ -1,1 +1,1 @@
-Posted on 4.01.2024 by: Marko Zupancic
+[Click here to join the KTM Wiki Community on GitHub](#)

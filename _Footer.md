@@ -1,1 +1,1 @@
-[Click here to join the KTM Wiki Community on GitHub](#)
+Interested in working with our team?[Click here to join the KTM Community](#)
